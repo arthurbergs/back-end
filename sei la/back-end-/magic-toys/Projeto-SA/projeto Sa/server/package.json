@@ -1,0 +1,27 @@
+{
+  "name": "magic-toys-api",
+  "version": "1.0.0",
+  "description": "API para gerenciar cards por categoria (meninas, mais-vendidos, meninos, bebes)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "express",
+    "sqlite3",
+    "api",
+    "cards"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
